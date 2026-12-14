@@ -1019,7 +1019,7 @@ class DshWebviewGtk:
         """启动 dsh web 子进程，并开启输出读取线程。"""
         try:
             self.process = subprocess.Popen(
-                ["npx", "--loglevel", "verbose", "--yes", "@deepseek-ai/dsh", "web", "--no-open", "--port", str(PORT)],
+                ["npx", "--loglevel", "verbose", "--yes", "@deepseek-ai/dsh@latest", "web", "--no-open", "--port", str(PORT)],
                 stdout=subprocess.PIPE,
                 stderr=subprocess.STDOUT,
                 text=True,
